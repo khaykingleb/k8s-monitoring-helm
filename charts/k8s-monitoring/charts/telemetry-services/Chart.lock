@@ -19,9 +19,9 @@ dependencies:
   version: 0.1.6
 - name: beyla
   repository: https://grafana.github.io/helm-charts
-  version: 1.16.19
+  version: 1.16.21
 - name: k8s-injection-controller
   repository: https://grafana.github.io/helm-charts
   version: 0.4.0
-digest: sha256:e7d991e9460c1e2de6f43a00ed6947b75db7d6f0b8230c265ecff17499e1227a
-generated: "2026-11-23T14:32:37.380443-06:00"
+digest: sha256:aa21323ece955a21edcab62fccf03639fc5c2fe4db7be5725b51c7a45578f6be
+generated: "2026-11-30T15:03:25.969004411Z"
